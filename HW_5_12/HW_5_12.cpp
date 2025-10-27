@@ -50,9 +50,39 @@ void task2()
     std::cout << "П = " << proizvedenie;
 }
 
+void task3()
+{
+    std::cout << "\n\n\ttask3:\n";
+    setlocale(LC_ALL, "Russian");//русификатор
+
+    //исходные данные
+    double e;
+    //ввод данных
+    std::cout << "введите e: ";
+    std::cin >> e;
+
+    //расчёт суммы
+    double summa = 0;
+    int i = 3;
+    while (true)
+    {
+        double slogaemoe = (pow(-1, 2 * i - 1)) / (i * (i - 1) * (i - 2));
+        if (abs(slogaemoe) < e)
+        {
+            break;
+        }
+        summa += slogaemoe;
+        i++;
+    }
+
+    std::cout << "Сумма = " << summa;
+}
+
+
 
 int main()
 {
     task1();
     task2();
+    task3();
 }
