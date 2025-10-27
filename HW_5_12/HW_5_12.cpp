@@ -25,7 +25,34 @@ void task1()
     std::cout << "Сумма = " << summa;
 }
 
+
+void task2()
+{
+    std::cout << "\n\n\ttask2:\n";
+    setlocale(LC_ALL, "Russian");//русификатор
+
+    //исходные данные
+    int k;
+    double x;
+    //ввод данных
+    std::cout << "введите k: ";
+    std::cin >> k;
+    std::cout << "введите x: ";
+    std::cin >> x;
+
+    //расчёт произведения
+    double proizvedenie = 1;
+    for (int n = 1; n <= k; n++)
+    {
+        proizvedenie *= 1 + (pow(x, 2 * n + 1) / (n * (n + 1)));
+    }
+
+    std::cout << "П = " << proizvedenie;
+}
+
+
 int main()
 {
     task1();
+    task2();
 }
